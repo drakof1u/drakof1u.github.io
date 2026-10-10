@@ -1,107 +1,1109 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light">
-  <title>Privacy Policy / PolÃ­tica de Privacidad â€” MP Apps Studio</title>
-  <style>
-    :root { color-scheme: light; }
-    body { max-width: 860px; margin: 0 auto; padding: 28px 20px 52px; font: 16px/1.7 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: #1b2430; background: #fff; }
-    h1, h2 { line-height: 1.3; color: #12344b; }
-    h1 { font-size: 1.85rem; }
-    h2 { font-size: 1.23rem; margin-top: 1.8em; }
-    p, li { overflow-wrap: break-word; }
-    a { color: #0874a4; }
-    .intro { color: #455362; }
-    .lang-nav { display: flex; gap: 16px; margin: 1rem 0 2rem; }
-    .divider { margin: 55px 0; border: 0; border-top: 2px solid #e3e9ed; }
-    .note { padding: 12px 16px; border-left: 4px solid #17a0bc; background: #f1fbfd; }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Política de Privacidad | MP Apps Studio</title>
+
+    <meta name="description"
+          content="Política de privacidad de las aplicaciones PDF y herramientas de documentos desarrolladas por MP Apps Studio.">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #f4f7fb;
+            color: #273444;
+            font-family: -apple-system, BlinkMacSystemFont,
+                         "Segoe UI", Roboto, Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        header {
+            background: linear-gradient(
+                135deg,
+                #10283f,
+                #174865
+            );
+            color: white;
+            text-align: center;
+            padding: 50px 20px 45px;
+        }
+
+        .brand {
+            color: #65d5df;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+        }
+
+        header h1 {
+            font-size: 30px;
+            font-weight: 700;
+            margin: 0 0 15px;
+            line-height: 1.3;
+        }
+
+        header p {
+            margin: 0;
+            color: #d0e2ec;
+            font-size: 15px;
+        }
+
+        .language-selector {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 28px;
+        }
+
+        .language-selector button {
+            background: transparent;
+            color: white;
+            border: 1px solid #799baa;
+            border-radius: 10px;
+            padding: 10px 22px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .language-selector button.active {
+            background: #65d5df;
+            color: #10283f;
+            border-color: #65d5df;
+        }
+
+        .language-selector button:focus-visible {
+            outline: 3px solid white;
+            outline-offset: 3px;
+        }
+
+        main {
+            max-width: 850px;
+            margin: 35px auto;
+            padding: 0 18px;
+        }
+
+        .intro {
+            background: #e8f7fa;
+            border-left: 4px solid #23a9bd;
+            border-radius: 8px;
+            padding: 20px 24px;
+            margin-bottom: 28px;
+        }
+
+        .intro p {
+            margin: 0;
+        }
+
+        .card {
+            background: white;
+            border-radius: 14px;
+            padding: 26px 30px;
+            margin-bottom: 18px;
+            border: 1px solid #e6edf3;
+            box-shadow: 0 3px 14px rgba(20, 40, 60, 0.04);
+        }
+
+        h2 {
+            color: #153d58;
+            font-size: 21px;
+            line-height: 1.4;
+            margin: 0 0 15px;
+        }
+
+        p {
+            margin: 0 0 14px;
+        }
+
+        p:last-child {
+            margin-bottom: 0;
+        }
+
+        ul {
+            padding-left: 22px;
+            margin: 12px 0;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        a {
+            color: #087e9b;
+            text-decoration: none;
+            font-weight: 500;
+            overflow-wrap: anywhere;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        a:focus-visible {
+            outline: 2px solid #087e9b;
+            outline-offset: 3px;
+        }
+
+        .updated {
+            text-align: center;
+            color: #68798b;
+            font-size: 14px;
+            margin-bottom: 28px;
+        }
+
+        .contact {
+            background: #edf8fa;
+            border-radius: 10px;
+            padding: 18px 20px;
+            margin-top: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 35px 20px;
+            background: #10283f;
+            color: #c6d8e3;
+            font-size: 14px;
+            margin-top: 45px;
+        }
+
+        footer strong {
+            color: white;
+        }
+
+        footer p {
+            margin: 4px 0;
+        }
+
+        [hidden] {
+            display: none !important;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 38px 18px;
+            }
+
+            header h1 {
+                font-size: 25px;
+            }
+
+            .card {
+                padding: 21px 19px;
+            }
+
+            h2 {
+                font-size: 19px;
+            }
+
+            main {
+                margin-top: 25px;
+            }
+
+            body {
+                font-size: 15px;
+            }
+        }
+    </style>
 </head>
+
 <body>
-  <nav class="lang-nav" aria-label="Language / Idioma">
-    <a href="#english" lang="en">English</a>
-    <a href="#espanol" lang="es">EspaÃ±ol</a>
-  </nav>
 
-  <main>
-    <section id="english" lang="en">
-      <h1>Privacy Policy â€” MP Apps Studio</h1>
-      <p class="intro"><strong>Last updated:</strong> October 10, 2026</p>
+<header>
+    <div class="brand">MP APPS STUDIO</div>
 
-      <h2>1. Scope and contact</h2>
-      <p>This policy covers the PDF and document utility apps published by <strong>MP Apps Studio</strong> that link to this page, including free features and any available paid features. Not every app includes all the services mentioned below. Apps with different data practices may need an additional, app-specific privacy notice.</p>
-      <p><strong>Privacy contact:</strong> <a href="mailto:migueljporcel@gmail.com">migueljporcel@gmail.com</a>.</p>
+    <h1 id="page-title">Política de Privacidad</h1>
 
-      <h2>2. Files and local processing</h2>
-      <p>Our PDF utilities are designed to create, read, convert, edit, and process documents locally on your device. MP Apps Studio does not upload the contents of the PDFs, images, or documents you select to its own servers as part of these local tools.</p>
-      <p>Files and app history may be stored on your device, depending on the feature you use. If you choose to share or export a file using another app or online service, that third party's privacy practices apply to that action.</p>
+    <p id="page-subtitle">
+        Transparencia, privacidad y control de tus documentos
+    </p>
 
-      <h2>3. Advertising (Google AdMob)</h2>
-      <p>Some free versions display ads provided by <strong>Google AdMob</strong>. Google's advertising SDK may collect and process information such as your IP address (which can indicate approximate location), advertising and other device identifiers, interactions with ads and the app, and performance or diagnostic information. This information may be used to deliver ads, measure their performance, and prevent fraud. It should <strong>not</strong> be assumed to be anonymous in all cases.</p>
-      <p>Where legally required, the app uses Google's <strong>User Messaging Platform (UMP)</strong> to present privacy choices and request consent. Depending on your choices and applicable law, you may receive personalized, non-personalized, or limited ads. Where the app provides a privacy-options control, you can use it to revisit your choices. You can also manage the Android advertising ID and advertising settings on your device.</p>
-      <p>Learn more: <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">How Google uses information from sites or apps that use its services</a>.</p>
+    <div class="language-selector"
+         role="group"
+         aria-label="Seleccionar idioma / Select language">
 
-      <h2>4. In-app purchases and subscriptions (Google Play)</h2>
-      <p>Some apps offer a one-time PRO purchase or a subscription through <strong>Google Play Billing</strong>. Google processes the payment. MP Apps Studio does not receive your full payment-card details through the app. The app may process purchase status, product identifiers, and purchase tokens or entitlement information to enable paid features and restore purchases; it may store entitlement status locally.</p>
-      <p>Payment and transaction information held by Google is subject to the <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a>.</p>
+        <button
+            id="button-es"
+            type="button"
+            class="active"
+            aria-pressed="true"
+            onclick="changeLanguage('es')">
+            Español
+        </button>
 
-      <h2>5. Sharing and purposes</h2>
-      <p>MP Apps Studio does not sell your document contents. Technical information may be processed by Google through AdMob, UMP, and Google Play services when those services are included in an app, for purposes such as advertising, consent management, purchase processing, measurement, and security. We do not transmit your document contents to these services as part of local PDF processing.</p>
+        <button
+            id="button-en"
+            type="button"
+            aria-pressed="false"
+            onclick="changeLanguage('en')">
+            English
+        </button>
 
-      <h2>6. Retention and deletion</h2>
-      <p>Documents, exported files, preferences, and history saved locally generally remain until you delete them through the app or your device's file manager. Uninstalling an app generally removes its private app data, but files saved to shared storage may remain and must be deleted separately. The retention of data handled by Google is governed by Google's own policies. For a privacy request relating to information handled directly by MP Apps Studio, contact us at the email above.</p>
+    </div>
+</header>
 
-      <h2>7. Security</h2>
-      <p>Local documents are protected by the security mechanisms of your device and Android. Third-party services are responsible for their own security practices. No storage or transmission system can be guaranteed to be completely secure.</p>
+<main>
 
-      <h2>8. Privacy choices and rights</h2>
-      <p>Depending on where you live, you may have rights to access, correct, delete, restrict, or object to certain processing of your personal information, and to withdraw consent where processing relies on consent. Contact us for requests relating to data handled by MP Apps Studio. For data handled by Google, use Google's privacy controls and request channels. In the European Economic Area, you may also contact your local data-protection authority.</p>
+<!-- ================================== -->
+<!--          VERSIÓN ESPAÑOLA          -->
+<!-- ================================== -->
 
-      <h2>9. Changes to this policy</h2>
-      <p>We may update this policy when our apps, third-party services, or legal requirements change. The latest version and update date will be published on this page.</p>
+<div id="spanish-content" lang="es">
+
+    <p class="updated">
+        Última actualización: 10 de octubre de 2026
+    </p>
+
+    <div class="intro">
+        <p>
+            En <strong>MP Apps Studio</strong> respetamos
+            tu privacidad. Nuestras herramientas PDF están
+            diseñadas para procesar tus documentos
+            directamente en tu dispositivo, sin necesidad
+            de enviarlos a nuestros servidores.
+            Algunas aplicaciones incorporan servicios
+            de Google para publicidad, consentimiento
+            y compras integradas, tal como explicamos
+            a continuación.
+        </p>
+    </div>
+
+    <section class="card">
+        <h2>1. Ámbito de aplicación</h2>
+
+        <p>
+            Esta política de privacidad se aplica a las
+            aplicaciones de PDF y herramientas de documentos
+            desarrolladas por MP Apps Studio que incluyen
+            un enlace a esta página.
+        </p>
+
+        <p>
+            Comprende tanto las funciones gratuitas como
+            las funciones PRO y las suscripciones que
+            puedan estar disponibles.
+        </p>
+
+        <p>
+            No todas nuestras aplicaciones utilizan los
+            mismos servicios. Las prácticas específicas
+            dependen de las funcionalidades de cada una.
+        </p>
+
+        <p>
+            Las aplicaciones de otras categorías pueden
+            disponer de políticas de privacidad específicas.
+        </p>
     </section>
 
-    <hr class="divider">
+    <section class="card">
+        <h2>2. Procesamiento de documentos</h2>
 
-    <section id="espanol" lang="es">
-      <h1>PolÃ­tica de privacidad â€” MP Apps Studio</h1>
-      <p class="intro"><strong>Ãšltima actualizaciÃ³n:</strong> 10 de octubre de 2026</p>
+        <p>
+            Las aplicaciones PDF de MP Apps Studio están
+            diseñadas para realizar sus operaciones
+            directamente en el dispositivo del usuario.
+        </p>
 
-      <h2>1. Ãmbito de aplicaciÃ³n y contacto</h2>
-      <p>Esta polÃ­tica se aplica a las aplicaciones de PDF y documentos publicadas por <strong>MP Apps Studio</strong> que enlazan a esta pÃ¡gina, tanto en sus funciones gratuitas como en las de pago, si las hay. No todas las aplicaciones utilizan todos los servicios que se describen. Las aplicaciones con tratamientos de datos diferentes pueden necesitar informaciÃ³n de privacidad adicional y especÃ­fica.</p>
-      <p><strong>Contacto de privacidad:</strong> <a href="mailto:migueljporcel@gmail.com">migueljporcel@gmail.com</a>.</p>
+        <p>
+            Estas operaciones pueden incluir:
+        </p>
 
-      <h2>2. Archivos y procesamiento local</h2>
-      <p>Nuestras herramientas PDF estÃ¡n diseÃ±adas para crear, leer, convertir, editar y procesar documentos localmente en el dispositivo. MP Apps Studio no sube el contenido de los PDF, imÃ¡genes o documentos seleccionados a servidores propios como parte de estas herramientas locales.</p>
-      <p>SegÃºn la funciÃ³n utilizada, los archivos y el historial pueden guardarse en el dispositivo. Si decides compartir o exportar un archivo mediante otra aplicaciÃ³n o servicio en lÃ­nea, se aplicarÃ¡n las prÃ¡cticas de privacidad del tercero elegido.</p>
+        <ul>
+            <li>Crear y convertir documentos PDF.</li>
+            <li>Comprimir, dividir y combinar archivos.</li>
+            <li>Leer, firmar y organizar documentos.</li>
+            <li>Extraer texto mediante OCR.</li>
+            <li>Convertir PDF en imágenes y viceversa.</li>
+            <li>Proteger documentos mediante contraseñas.</li>
+        </ul>
 
-      <h2>3. Publicidad (Google AdMob)</h2>
-      <p>Algunas versiones gratuitas muestran anuncios de <strong>Google AdMob</strong>. El SDK publicitario de Google puede recoger y tratar informaciÃ³n como la direcciÃ³n IP (que puede revelar una ubicaciÃ³n aproximada), identificadores publicitarios y otros identificadores del dispositivo, interacciones con anuncios y con la aplicaciÃ³n y datos de rendimiento o diagnÃ³stico. Estos datos pueden utilizarse para mostrar anuncios, medir su rendimiento y prevenir el fraude. No debe suponerse que todos estos datos son siempre anÃ³nimos.</p>
-      <p>Cuando la ley lo exige, la aplicaciÃ³n utiliza <strong>Google User Messaging Platform (UMP)</strong> para mostrar las opciones de privacidad y solicitar el consentimiento. SegÃºn tus preferencias y la normativa aplicable, puedes recibir anuncios personalizados, no personalizados o limitados. Cuando la aplicaciÃ³n disponga de un control de opciones de privacidad, podrÃ¡s utilizarlo para revisar tus elecciones. TambiÃ©n puedes gestionar el identificador publicitario y los ajustes de publicidad de Android en tu dispositivo.</p>
-      <p>MÃ¡s informaciÃ³n: <a href="https://policies.google.com/privacy?hl=es" rel="noopener noreferrer">PolÃ­tica de privacidad de Google</a> y <a href="https://policies.google.com/technologies/partner-sites?hl=es" rel="noopener noreferrer">CÃ³mo utiliza Google la informaciÃ³n de aplicaciones y sitios que usan sus servicios</a>.</p>
+        <p>
+            MP Apps Studio no necesita recibir el contenido
+            de tus documentos en servidores propios para
+            realizar estas operaciones.
+        </p>
 
-      <h2>4. Compras integradas y suscripciones (Google Play)</h2>
-      <p>Algunas aplicaciones ofrecen una compra Ãºnica PRO o una suscripciÃ³n mediante <strong>Google Play Billing</strong>. Google gestiona el pago. MP Apps Studio no recibe los datos completos de tu tarjeta de pago a travÃ©s de la aplicaciÃ³n. La aplicaciÃ³n puede tratar el estado de compra, los identificadores de producto y los tokens de compra o la informaciÃ³n de derechos adquiridos para activar las funciones de pago y restaurar compras; tambiÃ©n puede guardar localmente el estado de acceso PRO.</p>
-      <p>La informaciÃ³n de pago y las transacciones conservadas por Google estÃ¡n sujetas a su <a href="https://policies.google.com/privacy?hl=es" rel="noopener noreferrer">PolÃ­tica de privacidad</a>.</p>
+        <p>
+            Los documentos originales, resultados e
+            historiales pueden conservarse localmente
+            según las funciones y opciones utilizadas.
+        </p>
 
-      <h2>5. ComparticiÃ³n de datos y finalidades</h2>
-      <p>MP Apps Studio no vende el contenido de tus documentos. Google puede tratar informaciÃ³n tÃ©cnica a travÃ©s de AdMob, UMP y Google Play cuando dichos servicios se incluyan en una aplicaciÃ³n, para fines como publicidad, gestiÃ³n del consentimiento, procesamiento de compras, mediciÃ³n y seguridad. No transmitimos el contenido de tus documentos a esos servicios como parte del procesamiento local de PDF.</p>
-
-      <h2>6. ConservaciÃ³n y eliminaciÃ³n</h2>
-      <p>Los documentos, archivos exportados, preferencias e historial guardados localmente suelen permanecer hasta que los elimines desde la aplicaciÃ³n o el gestor de archivos del dispositivo. Al desinstalar una aplicaciÃ³n normalmente se borran sus datos privados, pero los archivos guardados en almacenamiento compartido pueden permanecer y deberÃ¡s eliminarlos por separado. La conservaciÃ³n de los datos tratados por Google se rige por sus propias polÃ­ticas. Para solicitudes relativas a informaciÃ³n tratada directamente por MP Apps Studio, contacta mediante el correo indicado arriba.</p>
-
-      <h2>7. Seguridad</h2>
-      <p>Los documentos locales estÃ¡n protegidos por los mecanismos de seguridad del dispositivo y Android. Los servicios de terceros son responsables de sus propias prÃ¡cticas de seguridad. NingÃºn sistema de almacenamiento o transmisiÃ³n puede garantizar una seguridad absoluta.</p>
-
-      <h2>8. Opciones y derechos de privacidad</h2>
-      <p>SegÃºn tu lugar de residencia, puedes tener derechos de acceso, rectificaciÃ³n, supresiÃ³n, limitaciÃ³n u oposiciÃ³n respecto de determinados tratamientos de datos personales, asÃ­ como a retirar el consentimiento cuando el tratamiento se base en Ã©l. Contacta con nosotros para solicitudes sobre datos tratados por MP Apps Studio. Para los datos tratados por Google, utiliza sus controles y canales de privacidad. En el Espacio EconÃ³mico Europeo tambiÃ©n puedes presentar una reclamaciÃ³n ante tu autoridad de protecciÃ³n de datos.</p>
-
-      <h2>9. Cambios en esta polÃ­tica</h2>
-      <p>Podemos actualizar esta polÃ­tica cuando cambien nuestras aplicaciones, los servicios de terceros o las obligaciones legales. Publicaremos aquÃ­ la versiÃ³n vigente y su fecha de actualizaciÃ³n.</p>
+        <p>
+            Si decides compartir o exportar un documento
+            mediante otra aplicación o servicio externo,
+            se aplicarán también las condiciones de
+            privacidad de dicho servicio.
+        </p>
     </section>
-  </main>
+
+    <section class="card">
+        <h2>3. Datos personales e información técnica</h2>
+
+        <p>
+            Nuestras herramientas PDF no requieren crear
+            una cuenta de MP Apps Studio para utilizar
+            sus funciones habituales.
+        </p>
+
+        <p>
+            Sin embargo, algunas aplicaciones utilizan
+            servicios de terceros que pueden tratar
+            determinados datos técnicos o personales.
+        </p>
+
+        <p>
+            Dependiendo de los servicios presentes en
+            cada aplicación, esta información puede incluir:
+        </p>
+
+        <ul>
+            <li>Dirección IP.</li>
+            <li>Identificadores publicitarios del dispositivo.</li>
+            <li>Información técnica del dispositivo.</li>
+            <li>Interacciones con anuncios.</li>
+            <li>Datos de funcionamiento y diagnóstico.</li>
+            <li>Información relacionada con compras integradas.</li>
+        </ul>
+
+        <p>
+            Estos datos no deben considerarse necesariamente
+            anónimos y su tratamiento depende del servicio
+            correspondiente.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>4. Publicidad mediante Google AdMob</h2>
+
+        <p>
+            Algunas aplicaciones gratuitas de MP Apps Studio
+            muestran anuncios proporcionados por
+            <strong>Google AdMob</strong>.
+        </p>
+
+        <p>
+            Google puede tratar información técnica,
+            identificadores e interacciones para:
+        </p>
+
+        <ul>
+            <li>Mostrar anuncios.</li>
+            <li>Personalizar publicidad cuando corresponda.</li>
+            <li>Medir el rendimiento publicitario.</li>
+            <li>Prevenir fraudes y usos indebidos.</li>
+            <li>Mantener la seguridad del servicio.</li>
+        </ul>
+
+        <p>
+            La información sobre el tratamiento de estos
+            datos se encuentra en la política de privacidad
+            de Google.
+        </p>
+
+        <p>
+            <a href="https://policies.google.com/privacy?hl=es"
+               target="_blank"
+               rel="noopener noreferrer">
+                Consultar la política de privacidad de Google
+            </a>
+        </p>
+
+        <p>
+            <a href="https://policies.google.com/technologies/partner-sites?hl=es"
+               target="_blank"
+               rel="noopener noreferrer">
+                Cómo utiliza Google los datos de las aplicaciones
+                que usan sus servicios
+            </a>
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>5. Consentimiento y preferencias publicitarias</h2>
+
+        <p>
+            Cuando corresponde, nuestras aplicaciones
+            utilizan <strong>Google User Messaging Platform
+            (UMP)</strong> para presentar información sobre
+            privacidad y solicitar las decisiones de
+            consentimiento necesarias.
+        </p>
+
+        <p>
+            Dependiendo de la normativa aplicable y de tus
+            preferencias, los anuncios pueden ser
+            personalizados, no personalizados o limitados.
+        </p>
+
+        <p>
+            Cuando la aplicación incluya una opción para
+            revisar las preferencias de privacidad,
+            podrás utilizarla para modificar tus elecciones.
+        </p>
+
+        <p>
+            También puedes consultar los controles de
+            privacidad y publicidad disponibles en
+            los ajustes de tu dispositivo Android.
+        </p>
+
+        <p>
+            La disponibilidad de anuncios puede depender
+            de tus preferencias, de la región y de
+            las condiciones del servicio publicitario.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>6. Compras PRO y suscripciones</h2>
+
+        <p>
+            Algunas aplicaciones de MP Apps Studio ofrecen
+            funciones adicionales mediante una compra única
+            PRO o una suscripción.
+        </p>
+
+        <p>
+            Las transacciones se realizan a través de
+            <strong>Google Play Billing</strong>.
+        </p>
+
+        <p>
+            Google gestiona el proceso de pago.
+            MP Apps Studio no recibe los datos completos
+            de tu tarjeta bancaria a través de la aplicación.
+        </p>
+
+        <p>
+            Para activar las funciones adquiridas y permitir
+            la restauración de compras, la aplicación puede
+            tratar información como:
+        </p>
+
+        <ul>
+            <li>Identificador del producto comprado.</li>
+            <li>Estado de la compra o suscripción.</li>
+            <li>Información de validación de la compra.</li>
+            <li>Estado local de acceso a funciones PRO.</li>
+        </ul>
+
+        <p>
+            El tratamiento de los datos de pago realizado
+            por Google se rige por sus propias políticas.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>7. Compartición y conservación de datos</h2>
+
+        <p>
+            MP Apps Studio no vende el contenido de
+            tus documentos.
+        </p>
+
+        <p>
+            El procesamiento local de los archivos PDF
+            no requiere transmitir su contenido a
+            Google AdMob ni a Google Play Billing.
+        </p>
+
+        <p>
+            Los servicios de Google integrados en algunas
+            aplicaciones pueden tratar información técnica
+            para publicidad, consentimiento, compras,
+            medición y seguridad.
+        </p>
+
+        <p>
+            Los archivos, preferencias e historiales
+            guardados localmente pueden permanecer
+            en el dispositivo hasta que los elimines.
+        </p>
+
+        <p>
+            Al desinstalar una aplicación, normalmente
+            se eliminan sus datos privados. Sin embargo,
+            los archivos exportados o guardados en
+            almacenamiento compartido pueden permanecer
+            y necesitar una eliminación independiente.
+        </p>
+
+        <p>
+            Los períodos de conservación aplicados
+            por Google se rigen por las políticas
+            de sus respectivos servicios.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>8. Seguridad de la información</h2>
+
+        <p>
+            Procuramos que nuestras aplicaciones utilicen
+            mecanismos adecuados de almacenamiento local
+            y las medidas de seguridad disponibles
+            en Android.
+        </p>
+
+        <p>
+            Los archivos almacenados en el dispositivo
+            también dependen de la seguridad y configuración
+            del propio sistema operativo.
+        </p>
+
+        <p>
+            Ningún sistema informático puede garantizar
+            una seguridad absoluta.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>9. Derechos y control del usuario</h2>
+
+        <p>
+            Dependiendo de la legislación aplicable,
+            puedes tener derecho a solicitar el acceso,
+            rectificación, supresión, limitación u oposición
+            respecto al tratamiento de tus datos personales.
+        </p>
+
+        <p>
+            También puedes retirar tu consentimiento
+            cuando el tratamiento se base en él.
+        </p>
+
+        <p>
+            Para consultas relacionadas con información
+            tratada directamente por MP Apps Studio,
+            puedes escribirnos mediante el correo
+            indicado en esta política.
+        </p>
+
+        <p>
+            Para información gestionada directamente
+            por Google, deberás utilizar los controles
+            y canales de privacidad correspondientes.
+        </p>
+
+        <p>
+            Si resides en el Espacio Económico Europeo,
+            también puedes presentar una reclamación
+            ante la autoridad de protección de datos
+            competente.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>10. Cambios en esta política</h2>
+
+        <p>
+            MP Apps Studio puede actualizar esta política
+            cuando cambien las funcionalidades de sus
+            aplicaciones, los servicios utilizados
+            o los requisitos legales aplicables.
+        </p>
+
+        <p>
+            La versión vigente estará disponible
+            en esta página junto con la fecha
+            de su última actualización.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>11. Contacto</h2>
+
+        <p>
+            Para cualquier consulta sobre privacidad
+            o tratamiento de datos, puedes contactar
+            con nosotros.
+        </p>
+
+        <div class="contact">
+            <p><strong>MP Apps Studio</strong></p>
+
+            <p>
+                Correo electrónico:
+                <a href="mailto:migueljporcel@gmail.com">
+                    migueljporcel@gmail.com
+                </a>
+            </p>
+        </div>
+    </section>
+
+</div>
+
+
+<!-- ================================== -->
+<!--          ENGLISH VERSION          -->
+<!-- ================================== -->
+
+<div id="english-content" lang="en" hidden>
+
+    <p class="updated">
+        Last updated: October 10, 2026
+    </p>
+
+    <div class="intro">
+        <p>
+            At <strong>MP Apps Studio</strong>,
+            we respect your privacy.
+            Our PDF utilities are designed to process
+            documents directly on your device without
+            uploading them to our servers.
+            Some applications include Google services
+            for advertising, consent management and
+            in-app purchases, as explained below.
+        </p>
+    </div>
+
+    <section class="card">
+        <h2>1. Scope of this policy</h2>
+
+        <p>
+            This privacy policy applies to PDF applications
+            and document utilities developed by MP Apps Studio
+            that link to this page.
+        </p>
+
+        <p>
+            It covers both free and paid features,
+            including PRO purchases and subscriptions
+            where available.
+        </p>
+
+        <p>
+            Not all applications use the same services.
+            Specific data practices depend on the features
+            provided by each application.
+        </p>
+
+        <p>
+            Applications in other categories may have
+            separate privacy policies.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>2. Local document processing</h2>
+
+        <p>
+            MP Apps Studio PDF applications are designed
+            to process documents directly on the user's
+            device.
+        </p>
+
+        <p>
+            These operations may include:
+        </p>
+
+        <ul>
+            <li>Creating and converting PDF documents.</li>
+            <li>Compressing, splitting and merging files.</li>
+            <li>Reading, signing and organizing documents.</li>
+            <li>Extracting text using OCR.</li>
+            <li>Converting PDFs to images and vice versa.</li>
+            <li>Password-protecting documents.</li>
+        </ul>
+
+        <p>
+            MP Apps Studio does not need to receive
+            your document contents on its own servers
+            to perform these operations.
+        </p>
+
+        <p>
+            Original files, generated documents and
+            history may be stored locally depending
+            on the features and settings you use.
+        </p>
+
+        <p>
+            If you share or export a document through
+            another application or online service,
+            that service's privacy practices will
+            also apply.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>3. Personal data and technical information</h2>
+
+        <p>
+            Our PDF utilities do not require users
+            to create an MP Apps Studio account
+            for their standard features.
+        </p>
+
+        <p>
+            However, some applications use third-party
+            services that may process technical
+            or personal information.
+        </p>
+
+        <p>
+            Depending on the services included,
+            this information may include:
+        </p>
+
+        <ul>
+            <li>IP addresses.</li>
+            <li>Device advertising identifiers.</li>
+            <li>Technical device information.</li>
+            <li>Advertising interactions.</li>
+            <li>Performance and diagnostic data.</li>
+            <li>Information related to in-app purchases.</li>
+        </ul>
+
+        <p>
+            This information should not automatically
+            be considered anonymous.
+            Its processing depends on the relevant
+            third-party service.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>4. Google AdMob advertising</h2>
+
+        <p>
+            Some free MP Apps Studio applications
+            display advertisements provided by
+            <strong>Google AdMob</strong>.
+        </p>
+
+        <p>
+            Google may process technical information,
+            identifiers and interactions to:
+        </p>
+
+        <ul>
+            <li>Display advertisements.</li>
+            <li>Personalize ads where applicable.</li>
+            <li>Measure advertising performance.</li>
+            <li>Prevent fraud and misuse.</li>
+            <li>Maintain service security.</li>
+        </ul>
+
+        <p>
+            More information about Google's data
+            processing practices is available
+            in its privacy policy.
+        </p>
+
+        <p>
+            <a href="https://policies.google.com/privacy"
+               target="_blank"
+               rel="noopener noreferrer">
+                Google Privacy Policy
+            </a>
+        </p>
+
+        <p>
+            <a href="https://policies.google.com/technologies/partner-sites"
+               target="_blank"
+               rel="noopener noreferrer">
+                How Google uses information from apps
+                that use its services
+            </a>
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>5. Consent and advertising preferences</h2>
+
+        <p>
+            Where applicable, our applications use
+            <strong>Google User Messaging Platform
+            (UMP)</strong> to provide privacy information
+            and request the necessary consent choices.
+        </p>
+
+        <p>
+            Depending on applicable laws and your
+            preferences, advertisements may be
+            personalized, non-personalized or limited.
+        </p>
+
+        <p>
+            When an application provides a privacy
+            preferences control, you can use it
+            to review your choices.
+        </p>
+
+        <p>
+            You can also manage available advertising
+            and privacy controls through your
+            Android device settings.
+        </p>
+
+        <p>
+            Advertising availability may depend
+            on your choices, region and the
+            advertising service.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>6. PRO purchases and subscriptions</h2>
+
+        <p>
+            Some MP Apps Studio applications offer
+            additional features through a one-time
+            PRO purchase or a subscription.
+        </p>
+
+        <p>
+            Transactions are processed through
+            <strong>Google Play Billing</strong>.
+        </p>
+
+        <p>
+            Google handles the payment process.
+            MP Apps Studio does not receive your
+            full payment-card details through the app.
+        </p>
+
+        <p>
+            To activate purchased features and restore
+            purchases, an application may process:
+        </p>
+
+        <ul>
+            <li>Purchased product identifiers.</li>
+            <li>Purchase or subscription status.</li>
+            <li>Purchase validation information.</li>
+            <li>Locally stored PRO entitlement status.</li>
+        </ul>
+
+        <p>
+            Payment information processed by Google
+            is subject to Google's own privacy policies.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>7. Data sharing and retention</h2>
+
+        <p>
+            MP Apps Studio does not sell the contents
+            of your documents.
+        </p>
+
+        <p>
+            Local PDF processing does not require
+            transmitting document contents to
+            Google AdMob or Google Play Billing.
+        </p>
+
+        <p>
+            Google services included in some applications
+            may process technical information for
+            advertising, consent management, purchases,
+            measurement and security.
+        </p>
+
+        <p>
+            Files, preferences and history stored
+            locally may remain on your device
+            until you delete them.
+        </p>
+
+        <p>
+            Uninstalling an application generally
+            removes its private app data.
+            However, exported files stored in
+            shared storage may remain and require
+            separate deletion.
+        </p>
+
+        <p>
+            Data retention periods applied by Google
+            are governed by its respective policies.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>8. Information security</h2>
+
+        <p>
+            We aim to use appropriate local storage
+            mechanisms and the security features
+            available on Android devices.
+        </p>
+
+        <p>
+            Files stored on your device also depend
+            on your operating system's security
+            and configuration.
+        </p>
+
+        <p>
+            No computer system can guarantee
+            absolute security.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>9. User rights and control</h2>
+
+        <p>
+            Depending on applicable laws,
+            you may have rights to access,
+            correct, delete, restrict or object
+            to certain processing of personal data.
+        </p>
+
+        <p>
+            You may also withdraw consent where
+            processing relies on consent.
+        </p>
+
+        <p>
+            For requests concerning information
+            handled directly by MP Apps Studio,
+            please contact us using the email
+            address provided in this policy.
+        </p>
+
+        <p>
+            For information managed directly
+            by Google, please use Google's
+            privacy controls and request channels.
+        </p>
+
+        <p>
+            If you live in the European Economic Area,
+            you may also lodge a complaint with
+            your relevant data protection authority.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>10. Changes to this policy</h2>
+
+        <p>
+            MP Apps Studio may update this policy
+            when application features, third-party
+            services or applicable legal requirements
+            change.
+        </p>
+
+        <p>
+            The current version will be available
+            on this page together with its
+            latest update date.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>11. Contact</h2>
+
+        <p>
+            If you have questions about privacy
+            or data processing, please contact us.
+        </p>
+
+        <div class="contact">
+            <p><strong>MP Apps Studio</strong></p>
+
+            <p>
+                Email:
+                <a href="mailto:migueljporcel@gmail.com">
+                    migueljporcel@gmail.com
+                </a>
+            </p>
+        </div>
+    </section>
+
+</div>
+
+</main>
+
+<footer>
+    <p><strong>MP Apps Studio</strong></p>
+    <p>Privacy Policy / Política de Privacidad</p>
+    <p>© 2026 MP Apps Studio</p>
+</footer>
+
+<script>
+    function changeLanguage(language) {
+        const spanish = document.getElementById(
+            "spanish-content"
+        );
+
+        const english = document.getElementById(
+            "english-content"
+        );
+
+        const buttonEs = document.getElementById(
+            "button-es"
+        );
+
+        const buttonEn = document.getElementById(
+            "button-en"
+        );
+
+        const isSpanish = language === "es";
+
+        spanish.hidden = !isSpanish;
+        english.hidden = isSpanish;
+
+        buttonEs.classList.toggle(
+            "active",
+            isSpanish
+        );
+
+        buttonEn.classList.toggle(
+            "active",
+            !isSpanish
+        );
+
+        buttonEs.setAttribute(
+            "aria-pressed",
+            String(isSpanish)
+        );
+
+        buttonEn.setAttribute(
+            "aria-pressed",
+            String(!isSpanish)
+        );
+
+        document.documentElement.lang = language;
+
+        document.getElementById(
+            "page-title"
+        ).textContent = isSpanish
+            ? "Política de Privacidad"
+            : "Privacy Policy";
+
+        document.getElementById(
+            "page-subtitle"
+        ).textContent = isSpanish
+            ? "Transparencia, privacidad y control de tus documentos"
+            : "Transparency, privacy and control over your documents";
+
+        document.title = isSpanish
+            ? "Política de Privacidad | MP Apps Studio"
+            : "Privacy Policy | MP Apps Studio";
+
+        window.scrollTo({
+            top: 0,
+            behavior: "instant"
+        });
+    }
+</script>
+
 </body>
 </html>
-
