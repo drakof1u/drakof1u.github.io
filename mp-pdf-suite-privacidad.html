@@ -1,1 +1,219 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Política de privacidad · MP PDF Suite</title>
+<style>
+*{box-sizing:border-box}
+html{--bg:#fcf8f2;--text:#2c1c1e;--red:#771637;--muted:#66565a;--line:#ded3cb;--surface:#fffdfa;--soft:#f6ece8;color-scheme:light}
+body{margin:0 auto;background:var(--bg);color:var(--text);font:1.04rem/1.64 system-ui,sans-serif;overflow-wrap:anywhere;max-width:66rem;padding:0 clamp(16px,5vw,60px) 2rem}
+a,button{color:var(--red);text-underline-offset:.19em}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #ae7543;outline-offset:3px}
+header,.bar,nav,footer,.brand{display:flex;flex-wrap:wrap;gap:.45rem 1rem;align-items:center}
+header,footer,.bar{justify-content:space-between}
+header{border-bottom:1px solid var(--line);padding:1rem 0}
+.brand{gap:.65rem;line-height:1.22}
+.brand b{font-size:1.06rem;letter-spacing:-.03em}
+.brand small{display:block;color:var(--muted);margin-top:.18rem}
+img{border-radius:24%}
+nav{gap:4px}
+button,.pill,nav a{font:600 .91rem/1.32 system-ui,sans-serif;background:var(--surface);display:inline-flex;align-items:center;justify-content:center;text-decoration:none;padding:.68rem 1rem;border-radius:20px;min-height:44px;border:1px solid var(--line);cursor:pointer}
+nav a[aria-current],.primary{background:#751534;color:#fff;border-color:#751534}
+button:disabled{opacity:.52;cursor:default}
+main{max-width:48rem;margin:2.4rem auto}
+.kicker,.num{font:bold .77rem/1.4 system-ui,sans-serif;color:var(--red);letter-spacing:.1em;text-transform:uppercase}
+.bar{font-size:.9rem}
+.bar a{font-weight:600}
+h1,h2,.lead{font-family:Georgia,serif;font-weight:500;line-height:1.12;letter-spacing:-.03em}
+h1{font-size:clamp(2.42rem,6.6vw,4.35rem);margin:.65rem 0 1rem}
+h2{font-size:clamp(1.6rem,3.8vw,2.1rem);margin:.4rem 0 1.12rem;break-after:avoid}
+.lead{background:var(--soft);border-left:4px solid var(--red);color:var(--red);font-size:clamp(1.28rem,2.65vw,1.52rem);line-height:1.4;letter-spacing:-.012em;padding:1.25rem 1.35rem;border-radius:0 12px 12px 0;margin:1.6rem 0}
+.meta,footer{font-size:.9rem;color:var(--muted)}
+section{border-top:1px solid var(--line);margin-top:1.75rem;padding-top:1.4rem}
+section:target{scroll-margin-top:1em}
+.index{margin:1.5rem 0 2.4rem;list-style-type:decimal-leading-zero;padding-left:1.95rem;font-size:.95rem}
+.index li{margin:.5rem 0;padding-left:.2em}
+.index li::marker{font-size:.84rem;color:var(--muted)}
+.num{display:block;letter-spacing:.06em;margin-bottom:.3rem}
+footer{margin-top:3rem;padding:1.2rem 0;border-top:1px solid var(--line)}
+[hidden]{display:none!important}
+
+@media(prefers-color-scheme:dark){html{color-scheme:dark;--bg:#181112;--text:#fbf4eb;--red:#ffb0bf;--line:#51363d;--surface:#281a1d;--muted:#cfbdb9;--soft:#331e24}
+}
+
+@media(max-width:540px){main{margin:1.65rem auto}
+body{font-size:1rem}
+nav a{padding:.5rem .85rem}
+.brand img{width:42px;height:42px}
+.lead{padding:.95rem 1rem}
+header{gap:.75rem}
+}
+
+@media print{html{color-scheme:light;--bg:white;--red:#65102c;--text:black;--muted:#433;--soft:white;--line:#ddd}
+body{padding:0;font:10.5pt/1.4 Arial,sans-serif}
+nav,.bar,footer,.index,.action,button{display:none!important}
+main{margin:0}
+h1{font-size:29pt}
+h2{font-size:17pt}
+.lead{font-size:14pt;padding:.7rem;margin:1rem 0}
+section{margin:.8rem 0;padding-top:.7rem}
+p{orphans:3;widows:3}
+.num{break-after:avoid}
+}
+
+
+</style>
+</head>
+<body>
+<header id="top"><div class="brand"><img width="50" height="50" alt="" src="data:image/png;base64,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"><div><b>MP PDF Suite</b><small>MP Apps Studio</small></div></div>
+<nav aria-label="Idioma / Language"><a id="bes" lang="es" href="#es">Español</a><a id="ben" lang="en" href="#en">English</a></nav>
+</header>
+<main lang="es" id="es"><div class="bar"><span class="kicker">MP PDF Suite · Android</span><a href="mp-pdf-suite-condiciones.html#es">Condiciones de uso ↗</a></div>
+<h1>Política de privacidad</h1>
+<p class="meta">Última actualización · 1 de enero de 2027</p>
+<p class="lead">Tus archivos se procesan en tu dispositivo. MP PDF Suite no muestra anuncios, no requiere una cuenta de MP Apps Studio y no ofrece almacenamiento en la nube.</p>
+<ol class="index">
+<li><a href="#es-1">Quién trata tus datos</a></li>
+<li><a href="#es-2">Documentos, cámara y archivos</a></li>
+<li><a href="#es-3">Qué se guarda en el móvil y cómo borrarlo</a></li>
+<li><a href="#es-4">Reconocimiento de texto y datos técnicos</a></li>
+<li><a href="#es-5">Suscripciones y asistencia</a></li>
+<li><a href="#es-6">Para qué se usan y durante cuánto tiempo</a></li>
+<li><a href="#es-7">Proveedores y comunicaciones internacionales</a></li>
+<li><a href="#es-8">Derechos y contacto</a></li>
+</ol>
+<section id="es-1">
+<h2><span class="num">01</span>Quién trata tus datos</h2>
+<p>Miguel Jiménez Porcel, bajo la marca MP Apps Studio, es el responsable de los tratamientos que realiza como desarrollador de MP PDF Suite para Android. Esta política se limita a la Suite. Otras aplicaciones del estudio tienen sus propias condiciones.</p>
+<p>Para consultas sobre privacidad y protección de datos, escribe a <a href="mailto:mpappsstudio@gmail.com">mpappsstudio@gmail.com</a>.</p>
+</section>
+<section id="es-2">
+<h2><span class="num">02</span>Documentos, cámara y archivos</h2>
+<p>La app trabaja con los PDF, fotos, documentos de Word y archivos de texto que abres, importas o creas. Procesa localmente el contenido, los nombres de archivo, las firmas dibujadas, las anotaciones, los formularios y las contraseñas que uses para trabajar con tus documentos. MP Apps Studio no recibe esos archivos ni las contraseñas de los PDF para realizar las operaciones.</p>
+<p>El escáner necesita acceso a la cámara para capturar páginas. Android también puede solicitar permiso para acceder a archivos, según la versión del sistema y la forma de abrirlos. Puedes denegar o revocar permisos desde los ajustes de Android. Las funciones que dependan de ellos quedarán limitadas.</p>
+<p>Si eliges un proveedor externo para abrir, exportar o compartir un archivo, ese proveedor puede transferir o sincronizar el documento según sus condiciones. Comprueba el destino antes de confirmar.</p>
+</section>
+<section id="es-3">
+<h2><span class="num">03</span>Qué se guarda en el móvil y cómo borrarlo</h2>
+<p>La biblioteca puede guardar copias internas, versiones anteriores, cambios pendientes, favoritos, posición de lectura, borradores, escaneos y miniaturas. Una firma guardada para reutilizarla permanece en la biblioteca de firmas hasta que la quites. Quitarla de esa biblioteca no elimina las firmas que ya aparecen en otros documentos.</p>
+<p><strong>Quitar de recientes</strong> oculta la entrada de esa lista. <strong>Quitar de la biblioteca</strong> elimina el documento de la Suite y sus datos internos asociados. Los originales externos y las copias ya exportadas permanecen donde los guardaste. Si un borrado se interrumpe, la app vuelve a intentarlo al arrancar.</p>
+<p>Puedes desactivar las miniaturas en Ajustes › Privacidad. La app borra las que haya generado para la biblioteca. Los PDF cifrados no generan miniaturas de biblioteca. Proteger una versión no cifra retroactivamente otras copias ni versiones anteriores que se conserven para deshacer cambios.</p>
+<p>Los borradores se guardan para que puedas recuperarlos. Si hay escaneos pendientes de más de 30 días, la app te pregunta qué hacer. Las copias temporales para compartir pueden persistir para que la app receptora termine de leerlas. La limpieza de caché se ejecuta al abrir la app y puede retirar los temporales caducados a partir de las 24 horas. No es un plazo máximo si no vuelves a abrirla.</p>
+<p>Borrar los datos de la app o desinstalarla puede eliminar el trabajo local sin exportar. Exporta antes lo que quieras conservar. No podemos recuperar archivos que solo existían en tu móvil.</p>
+</section>
+<section id="es-4">
+<h2><span class="num">04</span>Reconocimiento de texto y datos técnicos</h2>
+<p>La función OCR utiliza Google ML Kit. El reconocimiento se realiza en el dispositivo. ML Kit no envía a Google las imágenes o el texto de entrada ni el resultado del reconocimiento.</p>
+<p>El componente envía a Google métricas de uso y rendimiento. Según su versión y configuración pueden incluir modelo y sistema del dispositivo, versión de la app, identificadores de instalación, configuración, formato, resolución y tamaño de las entradas y salidas, tiempos, eventos y códigos de error. También puede contactar con Google para obtener actualizaciones o información de compatibilidad. Google utiliza estos datos para diagnóstico, mantenimiento, mejora y prevención de abusos. Consulta <a href="https://developers.google.com/ml-kit/terms">la información de privacidad de ML Kit</a> y <a href="https://developers.google.com/ml-kit/android-data-disclosure">el detalle de los datos técnicos</a>.</p>
+<p>MP PDF Suite no muestra publicidad ni utiliza AdMob para servir anuncios. MP Apps Studio no vende tus documentos ni usa su contenido para elaborar perfiles publicitarios.</p>
+</section>
+<section id="es-5">
+<h2><span class="num">05</span>Suscripciones y asistencia</h2>
+<p>Google Play gestiona las compras. Para activar, verificar o restaurar Premium, la app puede tratar el identificador de producto y plan, la referencia o token de compra, el estado de la suscripción y el acceso local. El desarrollador puede consultar datos de pedidos y transacciones en Play Console para gestionar la suscripción y atender incidencias. No recibe el número completo de tu tarjeta.</p>
+<p>Si nos escribes, tratamos tu correo, nombre si lo facilitas, mensaje y adjuntos para responder. El correo se gestiona mediante Gmail. <strong>No envíes contraseñas, datos bancarios ni documentos confidenciales.</strong> Si hace falta un ejemplo, utiliza un archivo de prueba o una captura con los datos ocultos.</p>
+</section>
+<section id="es-6">
+<h2><span class="num">06</span>Para qué se usan y durante cuánto tiempo</h2>
+<p><strong>Prestación del servicio.</strong> El tratamiento necesario para ejecutar las operaciones solicitadas, atender una consulta contractual o verificar Premium se basa en la ejecución del contrato o en medidas previas que solicites. Sin los datos necesarios puede que no sea posible realizar esa operación. El acceso local se conserva mientras sea necesario para comprobar tus derechos de uso.</p>
+<p><strong>Asistencia y seguridad.</strong> Para consultas generales y la protección frente a errores o abusos nos basamos, cuando procede, en nuestro interés legítimo en responder y mantener el servicio seguro, ponderando tus derechos. Conservamos las consultas hasta resolverlas y, si es necesario, las evidencias mínimas durante los plazos aplicables a posibles reclamaciones.</p>
+<p><strong>Obligaciones legales.</strong> Conservamos los justificantes que resulten necesarios durante los plazos fiscales, contables y legales aplicables. Cuando se requiera consentimiento para un tratamiento opcional lo solicitaremos previamente y podrás retirarlo sin afectar a los tratamientos anteriores. No adoptamos decisiones exclusivamente automatizadas que produzcan efectos jurídicos o similares sobre ti.</p>
+</section>
+<section id="es-7">
+<h2><span class="num">07</span>Proveedores y comunicaciones internacionales</h2>
+<p>Google trata información de Play, ML Kit y correo en función de cada servicio. Al visitar estas páginas alojadas en GitHub Pages, GitHub registra la dirección IP por seguridad. Estas páginas no incorporan analítica propia, anuncios ni cookies propias de seguimiento. Podemos comunicar información a autoridades cuando exista una obligación legal.</p>
+<p>Google y GitHub pueden tratar información fuera del Espacio Económico Europeo, incluidos Estados Unidos. Según el caso, utilizan decisiones de adecuación o garantías como cláusulas contractuales tipo. Puedes consultar cómo obtener información o una copia de las garantías en <a href="https://policies.google.com/privacy/frameworks?hl=es">las garantías de Google</a> y <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">la política de GitHub</a>. Consulta también <a href="https://policies.google.com/privacy?hl=es">la política de privacidad de Google</a>. Sus plazos de conservación dependen del servicio y la finalidad. Puedes pedirnos detalles de los tratamientos que nos correspondan.</p>
+</section>
+<section id="es-8">
+<h2><span class="num">08</span>Derechos y contacto</h2>
+<p>Puedes acceder a tus datos, pedir su rectificación o supresión, solicitar que limitemos su tratamiento, oponerte a él y, cuando proceda, solicitar la portabilidad. Escribe a <a href="mailto:mpappsstudio@gmail.com">mpappsstudio@gmail.com</a> explicando qué solicitas. Solo pediremos los datos necesarios para comprobar tu identidad si hay dudas razonables. Normalmente responderemos en un mes. Si se permite una ampliación, te informaremos dentro del primer mes.</p>
+<p>Puedes reclamar ante <a href="https://www.aepd.es/">la Agencia Española de Protección de Datos</a> o la autoridad competente de tu lugar de residencia o trabajo. Para los archivos que solo están en tu dispositivo, utiliza los controles de la app. Para los datos que Google gestiona por su cuenta, consulta <a href="https://policies.google.com/privacy?hl=es">la política de privacidad de Google</a>.</p>
+<p>Actualizaremos esta página cuando cambien las prácticas descritas e informaremos de los cambios relevantes por un medio adecuado.</p>
+</section>
+<footer><a href="#es">Volver arriba ↑</a><a href="mp-pdf-suite-condiciones.html#es">Condiciones de uso</a><button type="button" class="print" hidden>Imprimir o guardar</button>
+</footer>
+</main>
+<main lang="en" id="en"><div class="bar"><span class="kicker">MP PDF Suite · Android</span><a href="mp-pdf-suite-condiciones.html#en">Terms of use ↗</a></div>
+<h1>Privacy policy</h1>
+<p class="meta">Last updated · 1 January 2027</p>
+<p class="lead">Your files are processed on your device. MP PDF Suite has no ads, requires no MP Apps Studio account and offers no cloud storage.</p>
+<ol class="index">
+<li><a href="#en-1">Who is responsible for your data</a></li>
+<li><a href="#en-2">Documents, camera and file access</a></li>
+<li><a href="#en-3">What is stored on your phone and how to delete it</a></li>
+<li><a href="#en-4">Text recognition and technical data</a></li>
+<li><a href="#en-5">Subscriptions and support</a></li>
+<li><a href="#en-6">Purposes, legal grounds and retention</a></li>
+<li><a href="#en-7">Providers and international transfers</a></li>
+<li><a href="#en-8">Your rights and contact</a></li>
+</ol>
+<section id="en-1">
+<h2><span class="num">01</span>Who is responsible for your data</h2>
+<p>Miguel Jiménez Porcel, trading as MP Apps Studio, is responsible for the processing he carries out as the developer of MP PDF Suite for Android. This policy applies only to the Suite. Other apps from the studio have their own terms.</p>
+<p>For privacy and data protection enquiries, email <a href="mailto:mpappsstudio@gmail.com">mpappsstudio@gmail.com</a>.</p>
+</section>
+<section id="en-2">
+<h2><span class="num">02</span>Documents, camera and file access</h2>
+<p>The app works with the PDFs, photos, Word documents and text files you open, import or create. It processes content, file names, drawn signatures, annotations, form entries and document passwords locally. MP Apps Studio does not receive your files or PDF passwords to perform these operations.</p>
+<p>The scanner needs camera access to capture pages. Android may also request file access depending on the system version and how you open a file. You can deny or revoke permissions in Android settings. Features that depend on those permissions will be limited.</p>
+<p>If you choose an outside service to open, export or share a file, that service may transfer or sync it under its own terms. Check the destination before confirming.</p>
+</section>
+<section id="en-3">
+<h2><span class="num">03</span>What is stored on your phone and how to delete it</h2>
+<p>The library may store internal copies, earlier versions, pending changes, favourites, reading position, drafts, scans and thumbnails. A signature saved for reuse remains in the signature library until you remove it. Removing it there does not erase signatures already placed on documents.</p>
+<p><strong>Remove from recents</strong> hides the entry from that list. <strong>Remove from library</strong> deletes the document from the Suite and its associated internal data. External originals and previously exported copies stay where you saved them. If deletion is interrupted, the app retries on startup.</p>
+<p>You can turn off thumbnails in Settings › Privacy. This removes existing library thumbnails. Encrypted PDFs do not generate library thumbnails. Protecting a version does not retroactively encrypt separate copies or earlier versions kept to undo changes.</p>
+<p>Drafts are kept for recovery. For pending scans older than 30 days, the app asks what to do. Temporary shared copies can remain available while the receiving app reads them. Cache cleanup runs on startup and can remove expired temporary files after 24 hours. They may remain longer if you do not reopen the app.</p>
+<p>Clearing app data or uninstalling may erase unexported local work. Export anything you want to keep first. We cannot recover files that existed only on your phone.</p>
+</section>
+<section id="en-4">
+<h2><span class="num">04</span>Text recognition and technical data</h2>
+<p>The OCR feature uses Google ML Kit. Recognition runs on the device. ML Kit does not send your input images, input text or recognition results to Google.</p>
+<p>The component sends usage and performance metrics to Google. Depending on the version and configuration these can include device model and operating system, app version, installation identifiers, settings, format, resolution and size of inputs and outputs, timings, events and error codes. It may also contact Google for updates and compatibility information. Google uses this information for troubleshooting, maintenance, improvements and abuse prevention. See <a href="https://developers.google.com/ml-kit/terms">ML Kit privacy information</a> and <a href="https://developers.google.com/ml-kit/android-data-disclosure">the technical data disclosure</a>.</p>
+<p>MP PDF Suite does not show ads or use AdMob to serve them. MP Apps Studio does not sell your documents or use their content for advertising profiles.</p>
+</section>
+<section id="en-5">
+<h2><span class="num">05</span>Subscriptions and support</h2>
+<p>Google Play handles purchases. To activate, verify or restore Premium, the app may process product and plan IDs, a purchase reference or token, subscription status and local entitlement. The developer can view order and transaction details in Play Console to manage subscriptions and resolve issues. The developer does not receive your full card number.</p>
+<p>If you email us, we process your email address, name if supplied, message and attachments to reply. We use Gmail for email. <strong>Do not send passwords, banking details or confidential files.</strong> If we need an example, use a test file or a redacted screenshot.</p>
+</section>
+<section id="en-6">
+<h2><span class="num">06</span>Purposes, legal grounds and retention</h2>
+<p><strong>Service delivery.</strong> Processing needed to carry out requested tasks, handle a contractual enquiry or verify Premium is based on performing our contract or taking steps you request before a contract. Without the necessary information, we may be unable to perform that task. Local access information is kept as long as needed to verify your entitlement.</p>
+<p><strong>Support and security.</strong> For general enquiries and protection against errors or misuse, where appropriate, we rely on our legitimate interest in responding and maintaining a secure service, balanced against your rights. We keep enquiries until resolved and, if necessary, retain minimum evidence for applicable claim periods.</p>
+<p><strong>Legal obligations.</strong> We retain required records for the applicable tax, accounting and statutory periods. Where optional processing requires consent, we will seek it first. You can withdraw it without affecting earlier lawful processing. We do not make solely automated decisions with legal or similarly significant effects on you.</p>
+</section>
+<section id="en-7">
+<h2><span class="num">07</span>Providers and international transfers</h2>
+<p>Google processes information for Play, ML Kit and email according to the service. When you visit these pages hosted on GitHub Pages, GitHub logs your IP address for security. These pages have no first-party analytics, advertising or first-party tracking cookies. We may disclose information to authorities where legally required.</p>
+<p>Google and GitHub may process data outside the European Economic Area, including in the United States. Depending on the circumstances, they use adequacy decisions or safeguards such as standard contractual clauses. For details and how to request a copy of safeguards, see <a href="https://policies.google.com/privacy/frameworks?hl=en">Google’s transfer safeguards</a> and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>. See also <a href="https://policies.google.com/privacy?hl=en">the Google privacy policy</a>. Their retention periods depend on the service and purpose. You can contact us for details about processing for which we are responsible.</p>
+</section>
+<section id="en-8">
+<h2><span class="num">08</span>Your rights and contact</h2>
+<p>You may request access, correction, erasure, restriction, objection and, where applicable, data portability. Email <a href="mailto:mpappsstudio@gmail.com">mpappsstudio@gmail.com</a> explaining your request. If we reasonably doubt your identity, we will ask only for what is needed to verify it. We normally respond within one month. If an extension is permitted, we will let you know in the first month.</p>
+<p>You can complain to <a href="https://www.aepd.es/">the Spanish Data Protection Agency</a> or the competent authority where you live or work. For local-only files, use the app controls. For data Google controls independently, see <a href="https://policies.google.com/privacy?hl=en">the Google privacy policy</a>.</p>
+<p>We will update this page when practices change and communicate material changes by appropriate means.</p>
+</section>
+<footer><a href="#en">Back to top ↑</a><a href="mp-pdf-suite-condiciones.html#en">Terms of use</a><button type="button" class="print" hidden>Print or save</button>
+</footer>
+</main>
+<script>
+function show(){
+const hash=location.hash.slice(1),lang=/^(en|es)(-|$)/.test(hash)?hash.slice(0,2):navigator.language.toLowerCase().startsWith('es')?'es':'en';
+document.documentElement.lang=lang;
+for(const el of document.querySelectorAll('main')){
+el.hidden=el.id!==lang;
+let b=document.getElementById('b'+el.id); if(el.hidden)b.removeAttribute('aria-current');else b.setAttribute('aria-current','true');
+}
+document.title=document.querySelector('main:not([hidden]) h1').textContent+' · MP PDF Suite';
+if(hash===lang)scrollTo(0,0);else if(hash)document.getElementById(hash)?.scrollIntoView();
+}
+for(const btn of document.querySelectorAll('.print')){btn.hidden=false;btn.onclick=()=>window.print()}
+window.addEventListener('hashchange',show);show();
+</script>
+</body>
+</html>
 
