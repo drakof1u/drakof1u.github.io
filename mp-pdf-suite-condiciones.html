@@ -1,1 +1,213 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Condiciones de uso · MP PDF Suite</title>
+<style>
+*{box-sizing:border-box}
+html{--bg:#fcf8f2;--text:#2c1c1e;--red:#771637;--muted:#66565a;--line:#ded3cb;--surface:#fffdfa;--soft:#f6ece8;color-scheme:light}
+body{margin:0 auto;background:var(--bg);color:var(--text);font:1.04rem/1.64 system-ui,sans-serif;overflow-wrap:anywhere;max-width:66rem;padding:0 clamp(16px,5vw,60px) 2rem}
+a,button{color:var(--red);text-underline-offset:.19em}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #ae7543;outline-offset:3px}
+header,.bar,nav,footer,.brand{display:flex;flex-wrap:wrap;gap:.45rem 1rem;align-items:center}
+header,footer,.bar{justify-content:space-between}
+header{border-bottom:1px solid var(--line);padding:1rem 0}
+.brand{gap:.65rem;line-height:1.22}
+.brand b{font-size:1.06rem;letter-spacing:-.03em}
+.brand small{display:block;color:var(--muted);margin-top:.18rem}
+img{border-radius:24%}
+nav{gap:4px}
+button,.pill,nav a{font:600 .91rem/1.32 system-ui,sans-serif;background:var(--surface);display:inline-flex;align-items:center;justify-content:center;text-decoration:none;padding:.68rem 1rem;border-radius:20px;min-height:44px;border:1px solid var(--line);cursor:pointer}
+nav a[aria-current],.primary{background:#751534;color:#fff;border-color:#751534}
+button:disabled{opacity:.52;cursor:default}
+main{max-width:48rem;margin:2.4rem auto}
+.kicker,.num{font:bold .77rem/1.4 system-ui,sans-serif;color:var(--red);letter-spacing:.1em;text-transform:uppercase}
+.bar{font-size:.9rem}
+.bar a{font-weight:600}
+h1,h2,.lead{font-family:Georgia,serif;font-weight:500;line-height:1.12;letter-spacing:-.03em}
+h1{font-size:clamp(2.42rem,6.6vw,4.35rem);margin:.65rem 0 1rem}
+h2{font-size:clamp(1.6rem,3.8vw,2.1rem);margin:.4rem 0 1.12rem;break-after:avoid}
+.lead{background:var(--soft);border-left:4px solid var(--red);color:var(--red);font-size:clamp(1.28rem,2.65vw,1.52rem);line-height:1.4;letter-spacing:-.012em;padding:1.25rem 1.35rem;border-radius:0 12px 12px 0;margin:1.6rem 0}
+.meta,footer{font-size:.9rem;color:var(--muted)}
+section{border-top:1px solid var(--line);margin-top:1.75rem;padding-top:1.4rem}
+section:target{scroll-margin-top:1em}
+.index{margin:1.5rem 0 2.4rem;list-style-type:decimal-leading-zero;padding-left:1.95rem;font-size:.95rem}
+.index li{margin:.5rem 0;padding-left:.2em}
+.index li::marker{font-size:.84rem;color:var(--muted)}
+.num{display:block;letter-spacing:.06em;margin-bottom:.3rem}
+footer{margin-top:3rem;padding:1.2rem 0;border-top:1px solid var(--line)}
+[hidden]{display:none!important}
+
+@media(prefers-color-scheme:dark){html{color-scheme:dark;--bg:#181112;--text:#fbf4eb;--red:#ffb0bf;--line:#51363d;--surface:#281a1d;--muted:#cfbdb9;--soft:#331e24}
+}
+
+@media(max-width:540px){main{margin:1.65rem auto}
+body{font-size:1rem}
+nav a{padding:.5rem .85rem}
+.brand img{width:42px;height:42px}
+.lead{padding:.95rem 1rem}
+header{gap:.75rem}
+}
+
+@media print{html{color-scheme:light;--bg:white;--red:#65102c;--text:black;--muted:#433;--soft:white;--line:#ddd}
+body{padding:0;font:10.5pt/1.4 Arial,sans-serif}
+nav,.bar,footer,.index,.action,button{display:none!important}
+main{margin:0}
+h1{font-size:29pt}
+h2{font-size:17pt}
+.lead{font-size:14pt;padding:.7rem;margin:1rem 0}
+section{margin:.8rem 0;padding-top:.7rem}
+p{orphans:3;widows:3}
+.num{break-after:avoid}
+}
+
+
+</style>
+</head>
+<body>
+<header id="top"><div class="brand"><img width="50" height="50" alt="" src="data:image/png;base64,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"><div><b>MP PDF Suite</b><small>MP Apps Studio</small></div></div>
+<nav aria-label="Idioma / Language"><a id="bes" lang="es" href="#es">Español</a><a id="ben" lang="en" href="#en">English</a></nav>
+</header>
+<main lang="es" id="es"><div class="bar"><span class="kicker">MP PDF Suite · Android</span><a href="mp-pdf-suite-privacidad.html#es">Política de privacidad ↗</a></div>
+<h1>Condiciones de uso</h1>
+<p class="meta">Última actualización · 1 de enero de 2027</p>
+<p class="lead">Abrir y leer PDF es gratis. Las herramientas de creación, edición, conversión y protección requieren Premium. Antes de contratar verás la oferta disponible para tu cuenta y el importe que se te cobrará.</p>
+<p class="action"><a class="pill primary" href="https://play.google.com/store/account/subscriptions?sku=mp_pdf_suite_premium&amp;package=com.mpapps.pdfsuite">Suscripciones de Google Play</a></p>
+<ol class="index">
+<li><a href="#es-1">Titular y contacto</a></li>
+<li><a href="#es-2">Uso gratuito y Premium</a></li>
+<li><a href="#es-3">Planes, precios y prueba gratuita</a></li>
+<li><a href="#es-4">Renovar, cancelar o cambiar de plan</a></li>
+<li><a href="#es-5">Desistimiento, reembolsos y garantías</a></li>
+<li><a href="#es-6">Tus archivos y los límites de las herramientas</a></li>
+<li><a href="#es-7">Licencia, cambios y reclamaciones</a></li>
+</ol>
+<section id="es-1">
+<h2><span class="num">01</span>Titular y contacto</h2>
+<p>MP PDF Suite es una aplicación para Android desarrollada por <strong>Miguel Jiménez Porcel</strong>, que actúa bajo la marca <strong>MP Apps Studio</strong>. Estas condiciones regulan el uso de la Suite. Las aplicaciones individuales del estudio son productos independientes.</p>
+<p>Para consultas o reclamaciones, escribe a <a href="mailto:mpappsstudio@gmail.com">mpappsstudio@gmail.com</a>.</p>
+<p>Google Play distribuye la app y gestiona la contratación. Consulta el vendedor de tu compra en la pantalla de confirmación y en tu justificante. En España, las <a href="https://play.google.com/intl/es_es/about/play-terms/">Condiciones de Google Play</a> identifican a Google Commerce Limited como proveedor del contenido de Play cuando utilizas su sistema de facturación.</p>
+</section>
+<section id="es-2">
+<h2><span class="num">02</span>Uso gratuito y Premium</h2>
+<p>Puedes abrir y leer PDF sin suscribirte ni activar una prueba. Premium da acceso a las herramientas de la Suite durante el periodo de acceso activo. Incluye escaneado, creación desde imágenes, texto o DOCX, unión, división, rotación, conversión a JPG, extracción de texto con OCR, firma y formularios, marcas de agua, protección y desbloqueo, y compresión.</p>
+<p>La Suite no muestra anuncios ni requiere una cuenta de MP Apps Studio. Para contratar o restaurar Premium necesitas Google Play y la cuenta de Google correspondiente. Una compra PRO de una app individual no activa Premium en la Suite, ni a la inversa.</p>
+</section>
+<section id="es-3">
+<h2><span class="num">03</span>Planes, precios y prueba gratuita</h2>
+<p>Puedes elegir entre los planes mensual y anual que estén disponibles. Antes de confirmar, revisa el plan, la moneda, el importe total por periodo, los impuestos aplicables, las fechas de cobro y las promociones que muestre Google Play. Puedes volver atrás para cambiar tu elección o salir antes de confirmar. Guarda el justificante de compra.</p>
+<p><strong>Prueba de un mes.</strong> Solo se aplica si tu cuenta cumple los requisitos y Google Play te la ofrece expresamente al contratar. Durante ese mes no pagas la cuota. Para evitar el primer cobro, cancela en Google Play antes de que termine la prueba. Si no cancelas, la suscripción pasa automáticamente a ser de pago.</p>
+<p><strong>Plan anual.</strong> Si tu oferta incluye un primer año promocional, el primer cobro cubre una anualidad completa al precio de introducción. Si también hay prueba gratuita, la anualidad comienza cuando termina la prueba. Después se cobra el precio anual ordinario indicado para la renovación. Sin promoción se aplica el precio anual ordinario desde el primer cobro.</p>
+<p><strong>Plan mensual.</strong> El primer cobro mensual se realiza al terminar la prueba, si la hay. A continuación se cobra la tarifa mensual cada mes. Si no hay prueba, el primer periodo de pago empieza al confirmar la compra.</p>
+</section>
+<section id="es-4">
+<h2><span class="num">04</span>Renovar, cancelar o cambiar de plan</h2>
+<p>La suscripción se renueva automáticamente por el periodo elegido hasta que la canceles. Google Play puede procesar el cobro antes de que empiece el siguiente periodo. Consulta allí la fecha de renovación y cancela con antelación si no quieres renovar.</p>
+<p>Abre <a href="https://play.google.com/store/account/subscriptions?sku=mp_pdf_suite_premium&amp;package=com.mpapps.pdfsuite">Suscripciones de Google Play</a> con la cuenta de compra, elige MP PDF Suite, pulsa <strong>Cancelar suscripción</strong> y confirma. También puedes ir a Google Play › Perfil › Pagos y suscripciones › Suscripciones. <strong>Desinstalar la app no cancela la suscripción.</strong></p>
+<p>Normalmente conservarás Premium hasta el final del periodo pagado. Si cancelas durante una prueba, el acceso puede terminar de inmediato. Consulta la fecha que indica Google Play. Al finalizar Premium puedes seguir leyendo PDF. Conviene exportar antes cualquier trabajo que aún requiera herramientas Premium.</p>
+<p>Si se ofrece un cambio de plan, revisa el importe, la fecha de efecto y el tratamiento del tiempo restante antes de aceptarlo. Para recuperar acceso activo en otro dispositivo, utiliza la misma cuenta de Google y la opción de restaurar la suscripción. Restaurar Premium no transfiere archivos locales.</p>
+</section>
+<section id="es-5">
+<h2><span class="num">05</span>Desistimiento, reembolsos y garantías</h2>
+<p>Cancelar futuras renovaciones y solicitar la devolución de un cargo son trámites distintos. Consulta <a href="https://support.google.com/googleplay/answer/2479637?hl=es">la ayuda de reembolsos de Google Play</a> para solicitar un reembolso. Si el servicio presenta problemas, escribe a <a href="mailto:mpappsstudio@gmail.com">mpappsstudio@gmail.com</a> con una descripción del fallo y, si hace falta, la referencia del pedido.</p>
+<p>En la UE, como regla general, el consumidor dispone de 14 días desde la contratación a distancia para desistir, con las excepciones legales. En contenido digital de pago sin soporte físico, el derecho puede perderse al iniciarse el suministro si se dieron el consentimiento expreso previo, el reconocimiento de la pérdida de ese derecho y la confirmación exigida por ley. Si se trata de un servicio iniciado a petición del usuario durante ese plazo, puede corresponder un pago proporcional por lo ya prestado.</p>
+<p>Para ejercer el desistimiento cuando corresponda, comunica al vendedor tu decisión inequívoca dentro del plazo. Para compras de Google Play, consulta las vías y el formulario de las <a href="https://play.google.com/intl/es_es/about/play-terms/">Condiciones de Google Play</a> y la <a href="https://support.google.com/googleplay/answer/7659581?hl=es">política de reembolsos del EEE</a>. También puedes pedirnos ayuda.</p>
+<p>Conservas tus derechos legales de conformidad, actualizaciones y remedios ante defectos. Según proceda, puedes exigir la puesta en conformidad, una reducción del precio o la resolución del contrato. Nada en estas condiciones excluye responsabilidades o derechos irrenunciables.</p>
+</section>
+<section id="es-6">
+<h2><span class="num">06</span>Tus archivos y los límites de las herramientas</h2>
+<p>Solo debes trabajar con documentos que puedas utilizar legítimamente. Conservas tus derechos sobre ellos. No firmes en nombre de otra persona sin autorización ni intentes retirar protecciones sin permiso. Las firmas dibujadas son marcas visuales. La app no emite certificados ni crea con ellas una firma electrónica cualificada.</p>
+<p>El procesamiento se realiza en el dispositivo. Necesitas espacio disponible y, para escanear, una cámara compatible. La facturación, la comprobación de Premium y los enlaces externos pueden requerir Internet. La Suite no proporciona copia de seguridad en la nube. Conserva los originales y revisa el resultado antes de enviarlo o sustituir un archivo.</p>
+<p>El OCR está orientado al alfabeto latino y puede cometer errores. La conversión de DOCX puede cambiar la maquetación y omitir objetos incompatibles. Comprimir puede reducir la calidad y aplanar convierte las páginas en imágenes, con pérdida de campos editables, enlaces y texto seleccionable. Modificar un PDF puede invalidar firmas digitales. Algunas operaciones se bloquean por seguridad o compatibilidad.</p>
+</section>
+<section id="es-7">
+<h2><span class="num">07</span>Licencia, cambios y reclamaciones</h2>
+<p>Puedes instalar y utilizar la app en dispositivos compatibles conforme a estas condiciones y a las de Google Play. No puedes redistribuir la app ni suplantar su marca sin autorización, salvo los derechos que reconozcan la ley o las licencias aplicables. Las licencias de terceros se consultan en Acerca de.</p>
+<p>Informaremos de los cambios relevantes en estas condiciones o en el servicio con la antelación y los medios que correspondan. Los cambios de precio se comunicarán conforme a la normativa y al proceso de Google Play, solicitando aceptación cuando sea necesaria.</p>
+<p>Puedes guardar o imprimir estas condiciones. Para asistencia o reclamaciones escribe a <a href="mailto:mpappsstudio@gmail.com">mpappsstudio@gmail.com</a>. Se aplica la legislación española sin privarte de la protección obligatoria de tu país de residencia ni de los tribunales que te correspondan como consumidor.</p>
+</section>
+<footer><a href="#es">Volver arriba ↑</a><a href="mp-pdf-suite-privacidad.html#es">Política de privacidad</a><button type="button" class="print" hidden>Imprimir o guardar</button>
+</footer>
+</main>
+<main lang="en" id="en"><div class="bar"><span class="kicker">MP PDF Suite · Android</span><a href="mp-pdf-suite-privacidad.html#en">Privacy policy ↗</a></div>
+<h1>Terms of use</h1>
+<p class="meta">Last updated · 1 January 2027</p>
+<p class="lead">Opening and reading PDFs is free. Creation, editing, conversion and protection tools require Premium. Before subscribing, you will see the offer available to your account and the amount you will be charged.</p>
+<p class="action"><a class="pill primary" href="https://play.google.com/store/account/subscriptions?sku=mp_pdf_suite_premium&amp;package=com.mpapps.pdfsuite">Google Play subscriptions</a></p>
+<ol class="index">
+<li><a href="#en-1">Developer and contact</a></li>
+<li><a href="#en-2">Free reading and Premium</a></li>
+<li><a href="#en-3">Plans, prices and free trial</a></li>
+<li><a href="#en-4">Renewal, cancellation and plan changes</a></li>
+<li><a href="#en-5">Withdrawal, refunds and legal guarantees</a></li>
+<li><a href="#en-6">Your files and tool limitations</a></li>
+<li><a href="#en-7">Licence, changes and complaints</a></li>
+</ol>
+<section id="en-1">
+<h2><span class="num">01</span>Developer and contact</h2>
+<p>MP PDF Suite is an Android app developed by <strong>Miguel Jiménez Porcel</strong>, trading as <strong>MP Apps Studio</strong>. These terms cover use of the Suite. The studio’s individual apps are separate products.</p>
+<p>For enquiries or complaints, email <a href="mailto:mpappsstudio@gmail.com">mpappsstudio@gmail.com</a>.</p>
+<p>Google Play distributes the app and handles checkout. Check the seller shown at checkout and on your receipt. In Spain, the <a href="https://play.google.com/intl/en_ie/about/play-terms/">Google Play Terms of Service</a> identify Google Commerce Limited as the provider of Play content when using Google Play billing.</p>
+</section>
+<section id="en-2">
+<h2><span class="num">02</span>Free reading and Premium</h2>
+<p>You can open and read PDFs without subscribing or starting a trial. Premium provides access to the Suite’s tools while your entitlement is active. These include scanning, creating PDFs from images, text or DOCX, merging, splitting, rotating, converting to JPG, extracting text with OCR, signing and filling forms, watermarking, protecting and unlocking, and compressing PDFs.</p>
+<p>The Suite has no ads and requires no MP Apps Studio account. You need Google Play and the relevant Google account to subscribe or restore Premium. A PRO purchase in an individual app does not unlock Premium in the Suite, or vice versa.</p>
+</section>
+<section id="en-3">
+<h2><span class="num">03</span>Plans, prices and free trial</h2>
+<p>Choose from available monthly and annual plans. Before confirming, check the plan, currency, full charge per billing period, applicable taxes, billing dates and offers displayed by Google Play. You can go back to change your selection or exit before confirming. Keep your purchase receipt.</p>
+<p><strong>One-month trial.</strong> This applies only if your account qualifies and Google Play explicitly offers it at checkout. There is no subscription fee during that month. Cancel in Google Play before the trial ends to avoid the first charge. If you do not cancel, the subscription automatically becomes a paid plan.</p>
+<p><strong>Annual plan.</strong> If the offer includes an introductory first year, the first payment covers one full year at the introductory price. If there is also a free trial, that year starts when the trial ends. Subsequent renewals are charged at the stated standard annual price. Without an introductory discount, the standard annual price applies from the first charge.</p>
+<p><strong>Monthly plan.</strong> The first monthly payment is due when any trial ends. The monthly fee is then charged each month. If there is no trial, the first paid period starts when you confirm your purchase.</p>
+</section>
+<section id="en-4">
+<h2><span class="num">04</span>Renewal, cancellation and plan changes</h2>
+<p>Your subscription renews automatically for the selected period until you cancel. Google Play may process the charge before the next period starts. Check the renewal date there and cancel in advance if you do not wish to renew.</p>
+<p>Open <a href="https://play.google.com/store/account/subscriptions?sku=mp_pdf_suite_premium&amp;package=com.mpapps.pdfsuite">Google Play subscriptions</a> with the purchasing account, select MP PDF Suite, choose <strong>Cancel subscription</strong> and confirm. You can also go to Google Play › Profile › Payments and subscriptions › Subscriptions. <strong>Uninstalling the app does not cancel your subscription.</strong></p>
+<p>You generally keep Premium until the end of the paid period. If you cancel a trial, access may end immediately. Check the date shown by Google Play. You can still read PDFs after Premium ends. Export any work that still requires Premium tools beforehand.</p>
+<p>If a plan change is available, check the charge, effective date and treatment of remaining time before accepting. To restore an active subscription on another device, use the same Google account and the restore subscription option. Restoring Premium does not transfer local files.</p>
+</section>
+<section id="en-5">
+<h2><span class="num">05</span>Withdrawal, refunds and legal guarantees</h2>
+<p>Cancelling future renewals and requesting a refund for an existing charge are separate steps. See <a href="https://support.google.com/googleplay/answer/2479637?hl=en">Google Play refund help</a> to request a refund. For problems with the service, email <a href="mailto:mpappsstudio@gmail.com">mpappsstudio@gmail.com</a> with details of the issue and the order reference if necessary.</p>
+<p>In the EU, consumers generally have 14 days from entering into a distance contract to withdraw, subject to statutory exceptions. For paid digital content supplied without a physical medium, withdrawal rights may be lost once delivery starts if prior express consent, acknowledgment of that loss and legally required confirmation have been provided. If a service starts at your request during that period, you may owe a proportionate amount for services already provided.</p>
+<p>To withdraw where applicable, notify the seller of your clear decision within the required period. For Google Play purchases, see the contact options and form in the <a href="https://play.google.com/intl/en_ie/about/play-terms/">Google Play Terms of Service</a> and the <a href="https://support.google.com/googleplay/answer/7659581?hl=en">EEA refund policy</a>. You can also ask us for help.</p>
+<p>Your legal rights to conformity, updates and remedies for defects remain intact. Where applicable, you may seek correction, a price reduction or termination of the contract. These terms do not exclude any liability or right that cannot legally be excluded.</p>
+</section>
+<section id="en-6">
+<h2><span class="num">06</span>Your files and tool limitations</h2>
+<p>Only work with documents you are entitled to use. You keep your rights to your files. Do not sign for someone else without authority or attempt to remove protection without permission. Drawn signatures are visual marks. The app does not issue certificates or create a qualified electronic signature from a drawing.</p>
+<p>Processing takes place on your device. You need available storage and a compatible camera for scanning. Billing, entitlement verification and external links may require internet access. The Suite does not provide cloud backup. Keep originals and review the result before sharing or replacing a file.</p>
+<p>OCR is designed for Latin-script text and may make mistakes. DOCX conversion can change layout and omit unsupported objects. Compression may reduce quality. Flattening turns pages into images and removes editable fields, links and selectable text. Editing can invalidate digital signatures. Some operations are blocked for safety or compatibility.</p>
+</section>
+<section id="en-7">
+<h2><span class="num">07</span>Licence, changes and complaints</h2>
+<p>You may install and use the app on compatible devices under these terms and those of Google Play. You may not redistribute the app or impersonate the brand without permission, subject to your rights under applicable law and third-party licences. Third-party notices are available under About.</p>
+<p>We will give appropriate notice of material changes to these terms or the service using the methods and notice periods required. Price changes will be communicated under applicable law and Google Play procedures, seeking acceptance where required.</p>
+<p>You can save or print these terms. For support or complaints, email <a href="mailto:mpappsstudio@gmail.com">mpappsstudio@gmail.com</a>. Spanish law applies without limiting mandatory protections in your country of residence or your right to bring a claim before the courts available to you as a consumer.</p>
+</section>
+<footer><a href="#en">Back to top ↑</a><a href="mp-pdf-suite-privacidad.html#en">Privacy policy</a><button type="button" class="print" hidden>Print or save</button>
+</footer>
+</main>
+<script>
+function show(){
+const hash=location.hash.slice(1),lang=/^(en|es)(-|$)/.test(hash)?hash.slice(0,2):navigator.language.toLowerCase().startsWith('es')?'es':'en';
+document.documentElement.lang=lang;
+for(const el of document.querySelectorAll('main')){
+el.hidden=el.id!==lang;
+let b=document.getElementById('b'+el.id); if(el.hidden)b.removeAttribute('aria-current');else b.setAttribute('aria-current','true');
+}
+document.title=document.querySelector('main:not([hidden]) h1').textContent+' · MP PDF Suite';
+if(hash===lang)scrollTo(0,0);else if(hash)document.getElementById(hash)?.scrollIntoView();
+}
+for(const btn of document.querySelectorAll('.print')){btn.hidden=false;btn.onclick=()=>window.print()}
+window.addEventListener('hashchange',show);show();
+</script>
+</body>
+</html>
 
